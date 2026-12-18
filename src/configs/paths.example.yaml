@@ -1,0 +1,5 @@
+# Copy to src/configs/paths.yaml (git-ignored) and edit. Relative paths resolve from the repo root.
+hf_cache: /path/to/.cache/huggingface   # HF hub downloads (models, GQA parquet) and processed datasets
+data_dir: ./data                         # GQA scene graphs are downloaded here
+out_dir: ./outputs                       # features/, tables/, figures/, qa/, flow/ are written here
+exp0_dir: ./data/exp0                    # Experiment-0 prediction CSVs (only needed for --stage audit / link)

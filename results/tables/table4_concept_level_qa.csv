@@ -1,0 +1,9 @@
+,size,size,size,mean,mean,mean
+bin,preserved,strengthened,weakened,preserved,strengthened,weakened
+model,,,,,,
+Gemma-3-12B,6200,2159,1824,0.489,0.541,0.478
+Gemma-3-4B,6312,2720,1151,0.458,0.475,0.371
+InternVL3-2B,5659,1067,3735,0.551,0.573,0.567
+InternVL3-8B,7234,2628,599,0.588,0.606,0.663
+Qwen2.5-VL-3B,4545,28,5888,0.595,0.714,0.609
+Qwen2.5-VL-7B,5660,1718,3083,0.569,0.536,0.672

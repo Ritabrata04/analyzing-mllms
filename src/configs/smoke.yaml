@@ -1,0 +1,8 @@
+# Tiny run for checking hooks and the whole pipeline end to end (minutes per model).
+# Usage: python src/main.py --config src/configs/default.yaml src/configs/smoke.yaml --stage all
+# Point paths.out_dir somewhere else first, or delete the smoke outputs before the real run.
+data: {n_images: 30}
+extract: {shard_size: 30}
+probe: {n_boot: 20}
+qa: {n_causal: 10, n_valqa: 20}
+flow: {n_per_type: 8}

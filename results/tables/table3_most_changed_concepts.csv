@@ -1,0 +1,61 @@
+task,ctype,concept,n_test_pos,auc_A,auc_B,delta,lo,hi,protocol,verdict,model,transition
+object,object,glass,21,0.8896567,0.70853555,-0.18112117,-0.3176332,-0.06178235,pcaw,weakened,Gemma-3-12B,vision->proj
+object,object,glasses,11,0.9348786,0.807345,-0.12753361,-0.3473555,0.024895173,pcaw,preserved,Gemma-3-12B,vision->proj
+state,attribute,hanging,8,0.97619045,0.8654762,-0.11071426,-0.27570143,0.011244814,pcaw,preserved,Gemma-3-12B,vision->proj
+srel,relation,standing on,8,0.8933644,0.79099023,-0.102374196,-0.19290325,-0.03568016,pcaw,weakened,Gemma-3-12B,vision->proj
+srel,relation,by,12,0.5916124,0.49904993,-0.09256247,-0.28748468,0.047583442,pcaw,preserved,Gemma-3-12B,vision->proj
+object,object,letter,17,0.8726141,0.97995836,0.10734427,-0.0041527348,0.25873137,pcaw,preserved,Gemma-3-12B,vision->proj
+state,attribute,sitting,10,0.69902915,0.80679613,0.107766986,-0.047619045,0.3265751,pcaw,preserved,Gemma-3-12B,vision->proj
+color,attribute,orange,63,0.7621716,0.8778292,0.11565757,0.05641015,0.17771217,pcaw,strengthened,Gemma-3-12B,vision->proj
+color,attribute,purple,13,0.63145673,0.7840487,0.15259194,-0.0046925857,0.3107558,pcaw,preserved,Gemma-3-12B,vision->proj
+srel,relation,sitting on,10,0.41227642,0.6104878,0.1982114,0.063493,0.37539136,pcaw,strengthened,Gemma-3-12B,vision->proj
+object,object,glass,21,0.8896567,0.75622493,-0.13343179,-0.26971015,-0.009587409,pcaw,weakened,Gemma-3-4B,vision->proj
+object,object,picture,11,0.9271858,0.83256406,-0.09462172,-0.27930322,0.03135503,pcaw,preserved,Gemma-3-4B,vision->proj
+srel,relation,with,18,0.67753226,0.5935625,-0.08396977,-0.2638562,0.075043514,pcaw,preserved,Gemma-3-4B,vision->proj
+state,attribute,hanging,8,0.97619045,0.89761907,-0.07857138,-0.16522613,-0.0070833177,pcaw,weakened,Gemma-3-4B,vision->proj
+object,object,rock,18,0.9449772,0.8678634,-0.07711381,-0.2559188,0.084221095,pcaw,preserved,Gemma-3-4B,vision->proj
+hrel,relation,hrel: left of/right of,6989,0.8071516,0.9060379,0.09888631,0.09224716,0.10500234,pcaw,strengthened,Gemma-3-4B,vision->proj
+object,object,letter,17,0.8726141,0.9826696,0.110055506,-0.004514888,0.26307908,pcaw,preserved,Gemma-3-4B,vision->proj
+color,attribute,orange,63,0.7621716,0.8737374,0.11156577,0.043454975,0.18107821,pcaw,strengthened,Gemma-3-4B,vision->proj
+color,attribute,purple,13,0.63145673,0.76374954,0.1322928,-0.04616392,0.30471006,pcaw,preserved,Gemma-3-4B,vision->proj
+srel,relation,sitting on,10,0.41227642,0.7514634,0.339187,0.20782873,0.4984222,pcaw,strengthened,Gemma-3-4B,vision->proj
+material,attribute,glass,20,0.84583336,0.6458333,-0.20000005,-0.3617258,-0.048026863,pcaw,weakened,InternVL3-2B,vision->proj
+srel,relation,next to,8,0.86241883,0.7739448,-0.088474035,-0.24533267,0.0067594573,pcaw,preserved,InternVL3-2B,vision->proj
+object,object,windows,28,0.92808217,0.8419633,-0.08611888,-0.18389666,-0.010027701,pcaw,weakened,InternVL3-2B,vision->proj
+object,object,leaves,40,0.8892711,0.8091205,-0.080150604,-0.1590625,-0.009478278,pcaw,weakened,InternVL3-2B,vision->proj
+object,object,rock,18,0.8205869,0.7407681,-0.079818845,-0.16715987,-0.010606037,pcaw,weakened,InternVL3-2B,vision->proj
+srel,relation,by,12,0.64773345,0.6834962,0.035762727,-0.061541222,0.14820622,pcaw,preserved,InternVL3-2B,vision->proj
+object,object,foot,21,0.93646693,0.9886228,0.052155852,0.002240713,0.14057265,pcaw,strengthened,InternVL3-2B,vision->proj
+state,attribute,standing,24,0.7855805,0.8389513,0.053370774,-0.04621508,0.15677437,pcaw,preserved,InternVL3-2B,vision->proj
+state,attribute,sitting,10,0.8106796,0.8660194,0.055339813,-0.06698946,0.20984946,pcaw,preserved,InternVL3-2B,vision->proj
+srel,relation,sitting on,10,0.550813,0.6186179,0.06780487,-0.024066783,0.18210566,pcaw,preserved,InternVL3-2B,vision->proj
+size,attribute,short,23,0.80950624,0.66986,-0.13964623,-0.25326708,-0.035859548,pcaw,weakened,InternVL3-8B,vision->proj
+state,attribute,sitting,10,0.8699029,0.7601942,-0.10970873,-0.2500337,-0.020454377,pcaw,weakened,InternVL3-8B,vision->proj
+object,object,windows,28,0.936386,0.86077905,-0.07560694,-0.16512178,-0.0073735267,pcaw,weakened,InternVL3-8B,vision->proj
+state,attribute,standing,24,0.8309925,0.76498127,-0.06601125,-0.15543844,0.0070005404,pcaw,preserved,InternVL3-8B,vision->proj
+size,attribute,small,64,0.744391,0.6808494,-0.06354165,-0.14081047,0.0068134265,pcaw,preserved,InternVL3-8B,vision->proj
+srel,relation,near,111,0.666148,0.7102674,0.044119418,0.012328805,0.0780288,pcaw,strengthened,InternVL3-8B,vision->proj
+srel,relation,sitting on,10,0.83650404,0.8813008,0.044796765,-0.01371403,0.100286014,pcaw,preserved,InternVL3-8B,vision->proj
+material,attribute,plastic,17,0.7895744,0.84313726,0.05356288,-0.025194269,0.14084959,pcaw,preserved,InternVL3-8B,vision->proj
+srel,relation,with,18,0.6000636,0.7234497,0.123386085,0.00630393,0.21028493,pcaw,strengthened,InternVL3-8B,vision->proj
+srel,relation,by,12,0.555171,0.70412594,0.14895493,-0.05894331,0.36572573,pcaw,preserved,InternVL3-8B,vision->proj
+srel,relation,by,12,0.57247555,0.3946797,-0.17779586,-0.3254498,-0.08256977,pcaw,weakened,Qwen2.5-VL-3B,vision->proj
+object,object,trunk,8,0.9914094,0.9062385,-0.085170925,-0.2848445,0.0015208215,pcaw,preserved,Qwen2.5-VL-3B,vision->proj
+object,object,cloud,14,0.9863457,0.9026835,-0.08366221,-0.20393515,-0.00029108376,pcaw,weakened,Qwen2.5-VL-3B,vision->proj
+size,attribute,small,64,0.81209934,0.7341346,-0.07796472,-0.13727078,-0.021664623,pcaw,weakened,Qwen2.5-VL-3B,vision->proj
+size,attribute,large,87,0.7470596,0.67923015,-0.06782943,-0.11266692,-0.01673696,pcaw,weakened,Qwen2.5-VL-3B,vision->proj
+material,attribute,glass,20,0.65416664,0.72083336,0.06666672,-0.03337868,0.16676483,pcaw,preserved,Qwen2.5-VL-3B,vision->proj
+srel,relation,next to,8,0.6920658,0.7617695,0.0697037,-0.021590859,0.1882226,pcaw,preserved,Qwen2.5-VL-3B,vision->proj
+object,object,logo,23,0.88127834,0.95311546,0.07183713,-0.0005624041,0.17407696,pcaw,preserved,Qwen2.5-VL-3B,vision->proj
+object,object,rock,18,0.8495635,0.9451207,0.09555721,-0.014381655,0.21658531,pcaw,preserved,Qwen2.5-VL-3B,vision->proj
+srel,relation,with,18,0.5397345,0.6648936,0.12515914,-0.016185097,0.29329818,pcaw,preserved,Qwen2.5-VL-3B,vision->proj
+object,object,leaves,40,0.9480755,0.8265991,-0.12147635,-0.20051947,-0.055562474,pcaw,weakened,Qwen2.5-VL-7B,vision->proj
+object,object,head,52,0.95044684,0.8340781,-0.11636877,-0.18060204,-0.057049215,pcaw,weakened,Qwen2.5-VL-7B,vision->proj
+object,object,rock,18,0.9303045,0.83185786,-0.09844667,-0.28336176,0.047021948,pcaw,preserved,Qwen2.5-VL-7B,vision->proj
+object,object,logo,23,0.98492885,0.8892477,-0.09568113,-0.21170652,-0.00574934,pcaw,weakened,Qwen2.5-VL-7B,vision->proj
+object,object,nose,30,0.94459677,0.86262816,-0.081968606,-0.18623069,0.005152452,pcaw,preserved,Qwen2.5-VL-7B,vision->proj
+object,object,bench,14,0.9365956,0.9779795,0.041383862,0.0011571258,0.100037605,pcaw,strengthened,Qwen2.5-VL-7B,vision->proj
+material,attribute,glass,20,0.63666666,0.68291664,0.046249986,-0.06928738,0.17163832,pcaw,preserved,Qwen2.5-VL-7B,vision->proj
+size,attribute,short,23,0.71278554,0.76326454,0.050478995,-0.07872824,0.16131121,pcaw,preserved,Qwen2.5-VL-7B,vision->proj
+object,object,dirt,8,0.92851895,0.9835538,0.055034876,0.0030975728,0.158235,pcaw,strengthened,Qwen2.5-VL-7B,vision->proj
+srel,relation,with,18,0.5857883,0.650982,0.06519371,-0.045566607,0.1704744,pcaw,preserved,Qwen2.5-VL-7B,vision->proj

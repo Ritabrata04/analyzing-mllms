@@ -1,0 +1,16 @@
+model,stage,task,ctype,probe,bal_acc,macro_auroc
+baseline,box,object,object,linear-std,0.09122498333454132,0.7899788022041321
+baseline,box,color,attribute,linear-std,0.11892293393611908,0.5733431577682495
+baseline,names,color,attribute,linear-std,0.22057533264160156,0.6745418310165405
+baseline,box,material,attribute,linear-std,0.27740898728370667,0.6662073731422424
+baseline,names,material,attribute,linear-std,0.4375210106372833,0.8250219225883484
+baseline,box,size,attribute,linear-std,0.3817070424556732,0.6505312919616699
+baseline,names,size,attribute,linear-std,0.427305668592453,0.683524489402771
+baseline,box,state,attribute,linear-std,0.21339285373687744,0.6685341000556946
+baseline,names,state,attribute,linear-std,0.43354830145835876,0.7802757024765015
+baseline,box,hrel,relation,linear-std,1.0,0.9999999403953552
+baseline,names,hrel,relation,linear-std,0.49606525897979736,0.49406248331069946
+baseline,box,vrel,relation,linear-std,0.873900294303894,0.9046920537948608
+baseline,names,vrel,relation,linear-std,0.599706768989563,0.7386363744735718
+baseline,box,srel,relation,linear-std,0.2283608317375183,0.7535997033119202
+baseline,names,srel,relation,linear-std,0.29325419664382935,0.8040919899940491

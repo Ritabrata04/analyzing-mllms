@@ -1,0 +1,65 @@
+# Experiment settings for "The Curious Case of the Vision Projector".
+# Machine-specific paths live in paths.yaml (copy paths.example.yaml). Any key can be overridden on the
+# command line, e.g.  python src/main.py --stage probe --set probe.n_boot=100
+# Defaults reproduce the reported run (Colab / cluster with A100-80GB GPUs).
+
+seed: 42
+dtype: bfloat16                       # model weights and activations
+dataset_id: lmms-lab-encoder/GQA      # HF dataset with GQA images + instructions (parquet)
+scene_graph_url: https://downloads.cs.stanford.edu/nlp/data/gqa/sceneGraphs.zip
+
+models:                               # name: label used in every file name; kind selects the wrapper class
+  - {name: Qwen2.5-VL-3B, family: Qwen,     size: 3B,  model_id: Qwen/Qwen2.5-VL-3B-Instruct, kind: qwen}
+  - {name: InternVL3-2B,  family: InternVL, size: 2B,  model_id: OpenGVLab/InternVL3-2B,      kind: internvl}
+  - {name: Gemma-3-4B,    family: Gemma,    size: 4B,  model_id: google/gemma-3-4b-it,        kind: gemma}
+  - {name: Qwen2.5-VL-7B, family: Qwen,     size: 7B,  model_id: Qwen/Qwen2.5-VL-7B-Instruct, kind: qwen}
+  - {name: InternVL3-8B,  family: InternVL, size: 8B,  model_id: OpenGVLab/InternVL3-8B,      kind: internvl}
+  - {name: Gemma-3-12B,   family: Gemma,    size: 12B, model_id: google/gemma-3-12b-it,       kind: gemma}
+
+data:
+  n_images: 1500          # GQA val images with scene graphs used for probing
+  test_frac: 0.20         # image-level split: test, then val (for lambda selection), rest train
+  val_frac: 0.15
+  max_obj_per_img: 40
+  top_obj: 80             # object vocabulary: most frequent train names with >= min_count_obj examples
+  min_count_obj: 40
+  min_count_attr: 25
+  min_count_rel: 40
+
+image:
+  side: 448               # every model sees a 448x448 square ...
+  grid: 16                # ... which becomes a 16x16 grid of 256 LLM tokens in all three families
+
+extract:
+  batch_size: 32          # images per GPU
+  shard_size: 250         # images per checkpoint shard (extraction is resumable)
+  prompt: Describe the image.
+  tokens_per_object: 2    # token bank kept per object for LEACE fitting
+  geom_tokens_per_image: 24   # random tokens per image for geometry and position probes
+  n_lens_layers: 9        # logit-lens layers, evenly spaced
+  llm_probe_fracs: {llm25: 0.25, llm50: 0.50}
+
+probe:
+  pca_dim: 512            # every stage is reduced to this PCA dimension (capacity-matched probing)
+  protocols: [pcaw, std]  # add "white" to rerun the v1 full-width whitened probe (width-artifact table)
+  main_protocol: pcaw
+  lambdas: [0.0001, 0.001, 0.01, 0.1]
+  lbfgs_iters: 100
+  whiten_shrink: 0.000001 # only used by the "white" protocol
+  min_pos_test: 8         # min positives in the test split to report a per-concept AUROC
+  n_boot: 300             # paired bootstrap resamples for per-concept AUROC deltas
+  run_mlp: true
+  mlp_tasks: [object, color, hrel, srel]
+
+qa:
+  batch_size: 64          # questions per GPU
+  n_causal: 500           # testdev questions per causal set (color / position / control)
+  n_valqa: 1500           # val questions on probe-test images (instance-level analysis)
+
+flow:
+  n_per_type: 300         # val questions per type (color / name / position)
+  batch_size: 16
+  cut_fracs: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 1.0]
+  gap_cells: 16           # image tokens kept per question for the modality-gap analysis
+  gap_text: 12            # last prompt tokens kept for the modality-gap analysis
+  gap_qtype: color

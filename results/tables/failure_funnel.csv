@@ -1,0 +1,3145 @@
+model,qtype,vision probe,projector probe,LLM image-token probe,answer in top-10 (any layer),final answer,first_break
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,True,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,False,True,False,LLM image-token probe
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,False,True,True,False,projector probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-3B,color,False,False,True,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,color,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,color,False,True,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,True,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,True,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,False,True,False,LLM image-token probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,False,True,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-3B,color,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,color,True,True,True,True,True,intact
+Qwen2.5-VL-3B,color,True,True,False,True,False,LLM image-token probe
+Qwen2.5-VL-3B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,False,True,False,LLM image-token probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,False,True,True,True,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-3B,name,False,False,True,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,False,True,True,False,projector probe
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,True,True,False,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,True,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,False,True,False,LLM image-token probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,False,True,False,LLM image-token probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,False,True,False,LLM image-token probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,True,True,False,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,True,True,True,projector probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,True,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-3B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+Qwen2.5-VL-3B,name,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,True,True,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,False,True,True,False,projector probe
+InternVL3-2B,color,False,True,True,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,False,False,True,True,projector probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,True,True,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,False,False,True,False,projector probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,False,False,True,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,False,False,True,True,projector probe
+InternVL3-2B,color,True,False,False,True,True,projector probe
+InternVL3-2B,color,False,True,True,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,True,False,True,True,False,projector probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,False,False,True,False,projector probe
+InternVL3-2B,color,False,False,False,False,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,False,True,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,True,True,True,True,vision probe
+InternVL3-2B,color,False,True,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,True,True,True,vision probe
+InternVL3-2B,color,False,False,True,False,False,vision probe
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,True,True,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,True,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,True,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,False,False,True,True,projector probe
+InternVL3-2B,color,False,True,False,True,True,vision probe
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,False,False,True,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,True,False,False,True,False,projector probe
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,True,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,True,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,False,False,True,True,projector probe
+InternVL3-2B,color,False,True,False,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,False,True,True,True,projector probe
+InternVL3-2B,color,True,False,True,True,False,projector probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,True,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,True,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,True,True,True,vision probe
+InternVL3-2B,color,True,False,True,True,False,projector probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,False,False,True,True,projector probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,False,False,True,True,projector probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,False,False,True,False,projector probe
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,True,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,True,False,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,True,False,False,True,True,projector probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,False,False,True,True,True,vision probe
+InternVL3-2B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,False,False,True,False,projector probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,False,False,True,False,projector probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,False,True,True,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,False,False,False,False,projector probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,True,True,True,True,False,final answer
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,True,True,True,True,True,intact
+InternVL3-2B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,True,vision probe
+InternVL3-2B,color,False,False,False,True,False,vision probe
+InternVL3-2B,color,True,False,False,True,True,projector probe
+InternVL3-2B,color,True,False,False,True,True,projector probe
+InternVL3-2B,color,False,False,True,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,True,True,True,False,vision probe
+InternVL3-2B,name,False,False,True,True,False,vision probe
+InternVL3-2B,name,False,False,True,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,True,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,False,False,True,True,projector probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,True,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,False,True,True,False,projector probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,True,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,False,False,True,True,projector probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,False,False,False,False,projector probe
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,True,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,True,False,True,False,vision probe
+InternVL3-2B,name,False,False,True,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,True,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,True,True,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,True,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,False,False,True,False,projector probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,True,True,True,True,vision probe
+InternVL3-2B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,False,True,True,False,projector probe
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,True,True,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,False,False,True,False,projector probe
+InternVL3-2B,name,False,True,True,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,True,True,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,False,True,True,True,projector probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,True,True,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,True,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,False,False,True,False,projector probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,True,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,True,True,True,True,vision probe
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,False,True,True,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,False,False,True,True,projector probe
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,True,True,True,True,vision probe
+InternVL3-2B,name,True,False,True,False,False,projector probe
+InternVL3-2B,name,False,True,False,False,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,False,False,True,False,projector probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,True,True,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,True,True,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,False,False,True,False,projector probe
+InternVL3-2B,name,False,True,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,True,False,False,True,False,projector probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,False,True,True,True,projector probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-2B,name,False,True,True,True,True,vision probe
+InternVL3-2B,name,False,True,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,False,False,True,False,projector probe
+InternVL3-2B,name,False,False,True,True,False,vision probe
+InternVL3-2B,name,False,False,False,True,False,vision probe
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,False,False,False,False,vision probe
+InternVL3-2B,name,False,False,False,True,True,vision probe
+InternVL3-2B,name,True,True,True,True,True,intact
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,True,True,True,True,False,final answer
+InternVL3-2B,name,False,True,True,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,True,True,True,vision probe
+Gemma-3-4B,color,True,False,True,True,True,projector probe
+Gemma-3-4B,color,False,True,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,False,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,False,False,True,True,projector probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,False,True,True,False,projector probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,True,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,True,False,True,True,vision probe
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,False,False,True,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,False,True,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,True,False,True,True,False,projector probe
+Gemma-3-4B,color,False,True,True,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,False,True,True,True,projector probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,True,True,False,False,False,LLM image-token probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,True,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,True,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,False,False,True,True,projector probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,True,True,True,False,vision probe
+Gemma-3-4B,color,False,False,True,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,True,False,True,False,vision probe
+Gemma-3-4B,color,False,True,False,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,False,False,True,False,projector probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,False,True,True,False,projector probe
+Gemma-3-4B,color,False,True,False,True,True,vision probe
+Gemma-3-4B,color,False,False,True,True,False,vision probe
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,True,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,color,True,False,False,True,True,projector probe
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,True,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,False,False,True,False,projector probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,False,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,False,False,True,False,projector probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,True,False,False,True,True,projector probe
+Gemma-3-4B,color,False,True,True,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,True,False,False,True,True,projector probe
+Gemma-3-4B,color,True,False,True,True,False,projector probe
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,False,False,True,False,projector probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,False,True,True,True,projector probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,True,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,True,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,True,False,False,True,True,projector probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,True,True,True,False,vision probe
+Gemma-3-4B,color,False,False,False,False,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,True,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,False,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,True,False,False,True,False,projector probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,True,False,True,True,False,projector probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,False,True,True,True,projector probe
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,True,False,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,True,True,False,final answer
+Gemma-3-4B,color,True,False,True,True,True,projector probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,False,True,True,False,projector probe
+Gemma-3-4B,color,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,color,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,color,False,True,False,True,False,vision probe
+Gemma-3-4B,color,False,True,False,True,True,vision probe
+Gemma-3-4B,color,True,False,True,True,False,projector probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,True,False,False,True,True,projector probe
+Gemma-3-4B,color,False,False,False,True,False,vision probe
+Gemma-3-4B,color,False,False,False,True,True,vision probe
+Gemma-3-4B,color,False,True,True,True,True,vision probe
+Gemma-3-4B,color,False,True,False,True,True,vision probe
+Gemma-3-4B,color,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,False,True,True,True,False,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,False,True,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,True,False,False,True,False,projector probe
+Gemma-3-4B,name,False,True,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,False,True,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,True,True,True,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,True,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,True,False,True,True,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,True,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,True,True,False,False,False,LLM image-token probe
+Gemma-3-4B,name,True,False,False,True,True,projector probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,False,False,False,False,projector probe
+Gemma-3-4B,name,False,True,True,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,False,False,True,False,projector probe
+Gemma-3-4B,name,False,False,True,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,False,True,False,False,projector probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,True,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,False,True,False,False,projector probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,False,False,False,False,projector probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,True,True,True,True,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,True,False,True,True,vision probe
+Gemma-3-4B,name,False,True,True,True,False,vision probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,False,False,True,False,projector probe
+Gemma-3-4B,name,False,False,True,False,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,False,False,False,False,projector probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,False,False,False,False,projector probe
+Gemma-3-4B,name,True,False,False,True,False,projector probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,False,True,False,False,projector probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,False,False,True,False,projector probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,False,True,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,False,False,True,True,projector probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,False,False,True,False,projector probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,True,False,True,False,vision probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,True,False,False,False,LLM image-token probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,True,False,False,False,False,projector probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,False,False,True,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,False,False,True,True,projector probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,False,True,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,False,False,False,LLM image-token probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,True,True,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,True,True,True,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,False,True,True,False,projector probe
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,True,False,False,True,True,projector probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,True,True,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,True,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,False,False,True,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,True,False,False,True,False,projector probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,True,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,True,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,True,True,True,True,vision probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,False,False,True,False,False,vision probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,False,False,False,False,projector probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,False,False,True,True,projector probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,True,False,True,False,vision probe
+Gemma-3-4B,name,False,True,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,False,False,False,False,projector probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,True,True,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,False,False,True,False,projector probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,True,True,True,True,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,True,False,False,True,False,projector probe
+Gemma-3-4B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,False,True,True,True,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,False,final answer
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,True,False,True,True,vision probe
+Gemma-3-4B,name,True,True,False,False,False,LLM image-token probe
+Gemma-3-4B,name,False,False,False,False,False,vision probe
+Gemma-3-4B,name,False,False,False,True,False,vision probe
+Gemma-3-4B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-4B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,False,False,True,True,False,vision probe
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Gemma-3-4B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-7B,color,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,False,False,True,False,projector probe
+Qwen2.5-VL-7B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-7B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-7B,color,True,True,False,True,False,LLM image-token probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,False,False,True,False,projector probe
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,color,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,True,False,True,True,False,projector probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,True,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,False,False,True,False,projector probe
+Qwen2.5-VL-7B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-7B,color,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-7B,color,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-7B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-7B,color,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,False,True,True,False,projector probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,False,True,True,True,projector probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,False,True,True,False,projector probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,False,False,False,False,projector probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,False,False,False,False,projector probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,False,False,True,True,projector probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,False,True,False,LLM image-token probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,color,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,color,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,color,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,color,True,True,False,True,True,LLM image-token probe
+Qwen2.5-VL-7B,color,True,True,True,True,True,intact
+Qwen2.5-VL-7B,color,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,True,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,False,True,True,True,projector probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,False,True,True,False,projector probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,True,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,name,True,False,True,False,False,projector probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,True,True,False,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,True,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,True,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,True,False,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,False,True,False,LLM image-token probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,True,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,True,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,False,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,False,False,False,vision probe
+Qwen2.5-VL-7B,name,False,False,True,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,False,False,True,False,projector probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,True,False,True,True,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,True,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,False,False,False,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,False,False,answer in top-10 (any layer)
+Qwen2.5-VL-7B,name,True,False,True,True,True,projector probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,False,True,True,True,False,vision probe
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+Qwen2.5-VL-7B,name,True,True,True,True,False,final answer
+Qwen2.5-VL-7B,name,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,True,True,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,color,False,False,True,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,True,True,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,True,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,False,False,True,False,projector probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,False,True,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,True,True,True,True,vision probe
+InternVL3-8B,color,True,False,False,True,True,projector probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,False,True,True,True,projector probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,False,False,True,True,projector probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,True,True,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,True,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,True,True,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,True,True,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,True,True,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,False,True,True,False,projector probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,True,False,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,True,True,True,False,vision probe
+InternVL3-8B,color,True,False,False,True,True,projector probe
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,True,False,False,True,True,projector probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,False,True,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,True,False,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,True,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,True,True,True,False,vision probe
+InternVL3-8B,color,False,False,True,True,False,vision probe
+InternVL3-8B,color,True,False,True,True,True,projector probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,False,True,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,False,False,True,True,projector probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,True,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,False,False,False,False,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,True,True,False,False,vision probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,False,True,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,True,True,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,False,True,True,True,projector probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,True,True,True,True,False,final answer
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,False,False,False,True,False,vision probe
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,color,False,False,False,True,True,vision probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,color,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,color,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,True,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,True,True,False,vision probe
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,True,True,True,True,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,False,False,True,True,projector probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,True,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,True,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,name,True,False,True,True,False,projector probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,False,False,False,LLM image-token probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,True,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,True,True,True,False,vision probe
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,True,True,True,True,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,True,True,True,True,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,True,True,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,False,False,True,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,True,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,False,True,True,LLM image-token probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,False,True,True,True,projector probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,True,True,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,False,False,False,LLM image-token probe
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,False,True,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,True,False,False,True,False,projector probe
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,False,False,answer in top-10 (any layer)
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,False,False,False,True,True,vision probe
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,False,False,False,True,False,vision probe
+InternVL3-8B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,False,True,False,LLM image-token probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,False,True,True,False,projector probe
+InternVL3-8B,name,False,False,False,False,False,vision probe
+InternVL3-8B,name,False,True,True,True,False,vision probe
+InternVL3-8B,name,True,False,True,True,False,projector probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,False,False,False,LLM image-token probe
+InternVL3-8B,name,True,True,True,True,True,intact
+InternVL3-8B,name,True,True,True,True,False,final answer
+InternVL3-8B,name,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,True,False,True,True,vision probe
+Gemma-3-12B,color,True,False,True,True,True,projector probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,False,False,True,True,projector probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,color,False,True,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,True,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,True,False,True,True,vision probe
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,False,False,True,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,False,True,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,True,False,True,True,False,projector probe
+Gemma-3-12B,color,False,True,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,False,True,True,False,projector probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,False,False,False,False,projector probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,color,False,False,True,True,False,vision probe
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,True,True,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,True,False,False,True,True,projector probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,False,True,False,True,False,vision probe
+Gemma-3-12B,color,False,False,True,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,True,True,True,False,vision probe
+Gemma-3-12B,color,False,True,False,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,True,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,False,False,True,False,projector probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,False,True,True,True,projector probe
+Gemma-3-12B,color,False,True,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,True,False,True,False,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,False,False,True,False,projector probe
+Gemma-3-12B,color,True,False,True,True,True,projector probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,False,True,True,True,projector probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,True,False,True,True,vision probe
+Gemma-3-12B,color,True,False,False,True,False,projector probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,False,True,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,False,True,False,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,False,False,True,True,projector probe
+Gemma-3-12B,color,True,False,False,True,True,projector probe
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,True,False,False,True,False,projector probe
+Gemma-3-12B,color,False,False,True,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,False,True,True,True,projector probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,True,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,False,True,True,True,projector probe
+Gemma-3-12B,color,True,False,False,True,True,projector probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,False,True,True,False,projector probe
+Gemma-3-12B,color,False,True,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,False,False,False,False,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,True,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,False,True,True,False,projector probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,True,False,True,True,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,False,False,True,True,projector probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,True,False,False,True,False,projector probe
+Gemma-3-12B,color,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,color,False,True,False,True,False,vision probe
+Gemma-3-12B,color,False,True,False,True,True,vision probe
+Gemma-3-12B,color,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,color,True,False,True,True,False,projector probe
+Gemma-3-12B,color,True,True,True,True,False,final answer
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,color,False,False,False,True,False,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,False,True,True,True,True,vision probe
+Gemma-3-12B,color,False,False,False,True,True,vision probe
+Gemma-3-12B,color,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,False,False,True,True,projector probe
+Gemma-3-12B,name,True,False,False,True,True,projector probe
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,True,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,True,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,name,True,True,False,False,False,LLM image-token probe
+Gemma-3-12B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,name,False,True,False,False,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,False,False,False,False,projector probe
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,False,False,False,False,projector probe
+Gemma-3-12B,name,False,False,True,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,False,False,False,False,projector probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,False,False,True,False,projector probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,True,True,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,False,True,True,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,name,False,False,True,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,False,True,True,False,projector probe
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,True,False,False,True,False,projector probe
+Gemma-3-12B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,False,True,False,False,projector probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,True,False,False,True,False,projector probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,False,False,True,True,projector probe
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,True,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,False,False,True,False,projector probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,True,False,True,False,vision probe
+Gemma-3-12B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,False,False,True,False,projector probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,False,False,True,False,projector probe
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,False,False,True,False,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,False,False,True,True,projector probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,False,True,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,False,False,False,LLM image-token probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,True,True,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,True,False,True,True,vision probe
+Gemma-3-12B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,True,True,True,vision probe
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,False,True,True,False,projector probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,False,False,True,True,projector probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,True,True,False,False,vision probe
+Gemma-3-12B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,name,False,False,True,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,True,False,False,False,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,True,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,True,True,True,vision probe
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,True,False,False,False,LLM image-token probe
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,True,True,True,True,vision probe
+Gemma-3-12B,name,True,False,True,False,False,projector probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,False,False,True,False,projector probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,name,False,False,True,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,False,False,False,False,projector probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,False,False,True,True,projector probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,True,True,True,True,vision probe
+Gemma-3-12B,name,False,True,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,False,False,True,False,projector probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,False,True,True,False,projector probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,True,True,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,name,True,False,False,True,False,projector probe
+Gemma-3-12B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,False,True,True,True,True,vision probe
+Gemma-3-12B,name,False,False,False,True,True,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,False,True,False,True,False,vision probe
+Gemma-3-12B,name,True,True,False,True,False,LLM image-token probe
+Gemma-3-12B,name,False,False,False,False,False,vision probe
+Gemma-3-12B,name,False,False,False,True,False,vision probe
+Gemma-3-12B,name,True,True,True,False,False,answer in top-10 (any layer)
+Gemma-3-12B,name,True,True,False,True,True,LLM image-token probe
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,False,False,True,True,False,vision probe
+Gemma-3-12B,name,True,True,True,True,True,intact
+Gemma-3-12B,name,True,True,True,True,False,final answer
+Gemma-3-12B,name,True,True,True,True,True,intact
